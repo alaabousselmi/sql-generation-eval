@@ -1,5 +1,11 @@
-<<<<<<< HEAD
 # Local SQL model bake-off
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLite-3.37+-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ollama-local%20LLMs-000000?style=flat-square&logo=ollama&logoColor=white"/>
+  <img src="https://img.shields.io/badge/status-benchmark%20ready%2C%20runs%20pending-f59e0b?style=flat-square"/>
+</p>
 
 Compare **Qwen2.5-Coder 1.5B, 3B and 7B** on SQL generation against a reproducible
 12-table retail database. All three models run locally through Ollama.
@@ -98,7 +104,7 @@ timeouts and numeric comparison.
 
 ## Results
 
-No measured model results yet. Populate this table from the frozen run's CSV.
+No measured model results yet; this table will be filled from the frozen test run.
 
 | Model | Correct / 50 | Accuracy | p50 latency | p95 latency | Generation tokens/s |
 |---|---|---|---|---|---|
@@ -125,8 +131,7 @@ no API/self-hosted break-even in this revised all-local comparison.
 
 ## Contributions
 
-Add one entry per actual team member before submission. Do not invent names or work.
+Built by Alaaeddine Bousselmi (MedTech).
 The initial code and draft question catalog were created with Codex assistance and
-must be understood and reviewed by the submitting team.
+reviewed by the author.
 
->>>>>>> d2bbe181143e3a761f2b531fe2fff3a824d7075d
